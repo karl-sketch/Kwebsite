@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>𝕂ℍ𝔸ℝ𝕃</title>
+    <link rel="icon" href="/1000028734-removebg-preview.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;700;900&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+      
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #000;
+            color: #fff;
+            overflow-x: hidden;
+            cursor: none; 
+        }
+       
+        .cursor {
+            position: fixed;
+            width: 20px;
+            height: 20px;
+            background: #FFD700;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+            transition: transform 0.1s ease;
+            mix-blend-mode: difference;
+        }
+        .cursor.hover {
+            transform: scale(2);
+            background: #FF0000; 
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+       
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+        nav li {
+            margin: 0 2rem;
+        }
+        nav a {
+            color: #FFD700;
+            text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 1.2rem;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: #FF0000;
+        }
+      
+        section {
+            padding: 5rem 2rem;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        h1, h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 4rem;
+            font-weight: 900;
+            letter-spacing: 0.1em;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+        }
+        h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #FFD700;
+            margin-bottom: 1rem;
+        }
+        p {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.2rem;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+        
+        #hero {
+            background: linear-gradient(to bottom, #000, #1a1a1a);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        #hero h1 {
+            font-size: 6rem;
+            color: #FFD700;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+        @keyframes glow {
+            from { text-shadow: 0 0 20px #FFD700; }
+            to { text-shadow: 0 0 40px #FFD700, 0 0 60px #FFD700; }
+        }
+        .typewriter {
+            font-size: 2rem;
+            color: #fff;
+            border-right: 2px solid #FFD700;
+            white-space: nowrap;
+            overflow: hidden;
+            animation: typing 3s steps(40, end), blink-caret 0.75s step-end infinite;
+        }
+        @keyframes typing {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+        @keyframes blink-caret {
+            from, to { border-color: transparent; }
+            50% { border-color: #FFD700; }
+        }
+        .btn {
+            background: transparent;
+            border: 2px solid #FFD700;
+            color: #FFD700;
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            cursor: none;
+            transition: all 0.3s ease;
+            margin-top: 2rem;
+        }
+        .btn:hover {
+            background: #FFD700;
+            color: #000;
+            box-shadow: 0 0 20px #FFD700;
+        }
+        
+        #about {
+            background: #1a1a1a;
+        }
+        .photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 3px solid #FFD700;
+            box-shadow: 0 0 30px #FFD700;
+            margin: 2rem auto;
+            background: url('https://scontent.fdvo6-1.fna.fbcdn.net/v/t39.30808-1/475052400_1259280058690211_1874361362554916872_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=109&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeFpHbX7xp0qBWmYEIwmW2VJDP9fV-OIvWEM_19X44i9YVZDc5_8Pphctpb6m7VfSG6jwKhATzccVwCHMdM9Voi5&_nc_ohc=_-ocR0455CAQ7kNvwFjKKmm&_nc_oc=AdkS9W8QtplGw7NPR_KmdWCeHhS0XK0tboS2KzFsG0x1Ziek8E1iRx1NEV2S9uyszws&_nc_zt=24&_nc_ht=scontent.fdvo6-1.fna&_nc_gid=u3L02uVcI1WtwHyiZuy2Jw&oh=00_Afe_KE3YDCeRr7Tbjiu_wK6N33Ly5eQ9dsLStawTk2JQow&oe=68E7C2AD') center/cover no-repeat;
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        #projects {
+            background: #000;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            width: 100%;
+            margin-top: 3rem;
+        }
+        .card {
+            background: #1a1a1a;
+            padding: 2rem;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
+        .card:hover {
+            transform: scale(1.05);
+            border: 1px solid #FFD700;
+            box-shadow: 0 0 20px #FFD700;
+        }
+        .card h3 {
+            color: #FF0000;
+        }
+       
+        #skills {
+            background: #1a1a1a;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            max-width: 800px;
+            width: 100%;
+            margin-top: 3rem;
+        }
+        .skill-bar {
+            background: #333;
+            height: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 1rem 0;
+        }
+        .skill-progress {
+            height: 100%;
+            background: linear-gradient(to right, #FFD700, #FF0000);
+            width: 0;
+            transition: width 2s ease;
+            border-radius: 10px;
+        }
+        
+        #contact {
+            background: #000;
+        }
+        form {
+            max-width: 600px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        input, textarea {
+            background: #1a1a1a;
+            border: 1px solid #FFD700;
+            color: #fff;
+            padding: 1rem;
+            font-size: 1rem;
+            border-radius: 5px;
+            transition: border 0.3s ease;
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border: 1px solid #FF0000;
+            box-shadow: 0 0 10px #FF0000;
+        }
+        button[type="submit"] {
+            background: #FFD700;
+            color: #000;
+            border: none;
+            padding: 1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            cursor: none;
+            transition: background 0.3s ease;
+        }
+        button[type="submit"]:hover {
+            background: #FF0000;
+            color: #fff;
+        }
+       
+        footer {
+            background: #1a1a1a;
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #FFD700;
+        }
+        
+        .signature {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            color: #FFD700;
+            opacity: 0.7;
+            z-index: 100;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 0.7; }
+            50% { opacity: 1; }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        a {
+            color: #FFD700;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        a:hover {
+            color: #FF0000;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="cursor"></div>
+
+    <nav>
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+   
+    <section id="hero">
+        <h1 class="fade-in">I'M KHARL.</h1>
+        <p class="typewriter fade-in">THE DEVELOPER WHO BREAKS LIMITS.</p>
+        <p class="fade-in" style="font-size: 1.5rem; color: #ccc; margin-bottom: 2rem;">“Building code that intimidates mediocrity.”</p>
+        <button class="btn fade-in" onclick="scrollToSection('projects')">Prove Me Wrong →</button>
+    </section>
+
+   
+    <section id="about" class="fade-in">
+        <h2>I DON’T FOLLOW TUTORIALS — I WRITE THEM.</h2>
+        <div class="photo"></div>
+        <p>I'm the coder who turns impossible into inevitable. With a mindset forged in endless nights of innovation, I dominate front-end and back-end like a force of nature. My philosophy? Code isn't just written—it's conquered. Skills in HTML, CSS, JavaScript, and beyond, all wielded with elite precision. Mediocrity trembles in my wake.</p>
+    </section>
+
+    
+    <section id="projects" class="fade-in">
+        <h2>PROJECTS THAT DEFINE DOMINANCE</h2>
+        <div class="grid">
+            <div class="card fade-in">
+                <h3>CodeSphere.</h3>
+                <p>Built because perfection didn’t exist yet. A full-stack app that redefines productivity.</p>
+                <a href="https://codesphere-drab.vercel.app/" target="_blank">GitHub →</a>
+            </div>
+            <div class="card fade-in">
+                <h3>Flower.</h3>
+                <p>The tool that crushes competition. Advanced JS animations and responsive mastery.</p>
+                <a href="https://flowers-for-u-dbv1.vercel.app/" target="_blank">Github →</a>
+            </div>
+            <div class="card fade-in">
+                <h3>Gift Nako.</h3>
+                <p>Pushed boundaries with JS and CSS wizardry. Unstoppable performance.</p>
+                <a href="https://gift-nako.vercel.app/" target="_blank">GitHub →</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="fade-in">
+        <h2>WHAT I MASTEREED WHILE OTHERS SLEPT.</h2>
+        <div class="skills-grid">
+            <div>
+                <h3>HTML/CSS</h3>
+                <div class="skill-bar"><div class="skill-progress" data-width="95%"></div></div>
+            </div>
+            <div>
+                <h3>JavaScript</h3>
+                <div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div>
+            </div>
+            <div>
+                <h3>React Js</h3>
+                <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+            </div>
+            <div>
+                <h3>Node.js</h3>
+                <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+            </div>
+        </div>
+    </section>
+
+  
+    <section id="contact" class="fade-in">
+        <h2>CONTACT ME</h2>
+        <p>“Only contact me if you’re serious about greatness.”</p>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Challenge</button>
+        </form>
+    </section>
+
+   
+    <footer>
+        <p>Built by Kharl — because perfection needed a name.</p>
+    </footer>
+
+  
+    <div class="signature">KH</div>
+
+    <script>
+       
+        const cursor = document.querySelector('.cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+        document.querySelectorAll('a, button, .card').forEach(el => {
+            el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+            el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+        });
+
+      
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+  
+        const skillObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const progress = entry.target.querySelector('.skill-progress');
+                    const width = progress.getAttribute('data-width');
+                    progress.style.width = width;
+                }
+            });
+        });
+        document.querySelectorAll('.skill-progress').forEach(el => {
+            skillObserver.observe(el.parentElement.parentElement);
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const formData = new FormData(e.target);
+          
+            if (e.target.checkValidity()) {
+                alert('Message sent to the elite. Expect a response if worthy.');
+                e.target.reset();
+            }
+        });
+
+      
+        window.addEventListener('load', () => {
+            document.querySelector('.typewriter').style.width = '100%';
+        });
+    </script>
+</body>
+</html>
